@@ -1,6 +1,6 @@
 # 💫 About Me
 
-I'm software developer, currently focus in backend development with java/spring boot, have knowledge of other programming languages ​​such as TypeScript and Python, including some of their libraries and frameworks.<br>
+Currently focus in backend development with java/spring boot, have knowledge of other programming languages ​​such as TypeScript and Python, including some of their libraries and frameworks.<br>
 
 ## 🌐 Socials
 
