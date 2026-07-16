@@ -1,12 +1,20 @@
-# About Me
+# Hi there, I'm Mauro! 👋
 
-Currently focused on backend development with java/spring boot, have knowledge of other programming languages ​​such as TypeScript and Python, including some of their libraries and frameworks.<br>
+<p align="left">
+  <a href="https://www.linkedin.com/in/mauro-eduardo-moya-palli-10520b188/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mmoyapalli@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-## Socials
+## 🚀 About Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mauro-eduardo-moya-palli-10520b188/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mmoyapalli@gmail.com)
+I am a **Software Developer** currently focused on **Backend Development** using **Java and Spring Boot**, also have intermediate knowledge of **TypeScript** and **Python**.
 
-## Tech Stack
+I deeply care about **how things work under the hood**. I am passionate about:
+*   **Clean Code & Clean Architecture**
+*   **Design Patterns & Microservices**
+*   **Testing & QA**
+
+## 🛠️ Tech Stack
 
 ### 💻 Languages
 <p align="left">
