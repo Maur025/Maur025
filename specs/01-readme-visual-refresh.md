@@ -1,6 +1,6 @@
 # SPEC 01 — Refresco visual y depuración del README
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** —
 > **Date:** 2026-12-17
 > **Objective:** Rediseñar `README.md` con header centrado, badges `flat-square` compactos y contenido resumido, quitando lo redundante y las dependencias de terceros.
@@ -65,17 +65,17 @@ Convenciones:
 
 ## Criterios de aceptación
 
-- [ ] `README.md` no contiene ningún badge con `style=for-the-badge`.
-- [ ] No hay badges ni links de LinkedIn ni de Email.
-- [ ] El H1 y el subtítulo `Backend Developer · Java & Spring Boot` están centrados.
-- [ ] No existen badges de JavaScript, Express.js ni SQLite.
-- [ ] No existe la categoría `Databases`; PostgreSQL, MongoDB y Redis están bajo `Backend & Data`.
-- [ ] Cada categoría del Tech Stack tiene un único bloque de badges.
-- [ ] "Currently Learning" lista solo el curso de Claude y el de Clean Architecture con AI, sin badges.
-- [ ] No hay referencias a `github-profile-summary-cards.vercel.app` ni `streak-stats.demolab.com`.
-- [ ] No queda el bloque comentado `<!-- ... GPRM ... -->`.
-- [ ] Todo el README está en inglés y cada encabezado conserva su emoji.
-- [ ] La vista previa de GitHub renderiza sin imágenes rotas.
+- [x] `README.md` no contiene ningún badge con `style=for-the-badge`.
+- [x] No hay badges ni links de LinkedIn ni de Email.
+- [x] El H1 y el subtítulo `Backend Developer · Java & Spring Boot` están centrados.
+- [x] No existen badges de JavaScript, Express.js ni SQLite.
+- [x] No existe la categoría `Databases`; PostgreSQL, MongoDB y Redis están bajo `Backend & Data`.
+- [x] Cada categoría del Tech Stack tiene un único bloque de badges.
+- [x] "Currently Learning" lista solo el curso de Claude y el de Clean Architecture con AI, sin badges.
+- [x] No hay referencias a `github-profile-summary-cards.vercel.app` ni `streak-stats.demolab.com`.
+- [x] No queda el bloque comentado `<!-- ... GPRM ... -->`.
+- [x] Todo el README está en inglés y cada encabezado conserva su emoji.
+- [x] La vista previa de GitHub renderiza sin imágenes rotas.
 
 ## Decisiones tomadas y descartadas
 
