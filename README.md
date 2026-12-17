@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Mauro! 👋
+# Hi there, I'm $\color{#5F3DA8}{\textsf{Maur025}}$! 👋
 
 Backend Developer · Java & Spring Boot
 
