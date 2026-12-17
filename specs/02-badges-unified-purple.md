@@ -1,6 +1,6 @@
 # SPEC 02 — Badges con color morado unificado
 
-> **Status:** Aprobado
+> **Status:** Implementado
 > **Depends on:** SPEC 01
 > **Date:** 2026-12-17
 > **Objective:** Unificar el color de todos los badges del Tech Stack en morado `8250DF` con logo blanco, eliminando el efecto multicolor actual.
@@ -50,13 +50,13 @@ https://img.shields.io/badge/<texto>-8250DF?style=flat-square&logo=<logo>&logoCo
 
 ## Criterios de aceptación
 
-- [ ] Los 24 badges de `README.md` usan `8250DF` como color de fondo.
-- [ ] Ningún badge contiene otro color hexadecimal (ni `%23XXXXXX`, ni `badgeColor`, ni nombres como `black` o `grey`).
-- [ ] Todo badge con `logo=` incluye `logoColor=white`.
-- [ ] Todos los badges conservan `style=flat-square`.
-- [ ] Los textos visibles, el orden y los `alt` no cambian respecto a SPEC 01.
-- [ ] Siguen existiendo 24 badges, repartidos 3 / 8 / 5 / 5 / 3 por categoría.
-- [ ] La vista previa de GitHub renderiza sin imágenes rotas y los logos se distinguen sobre el morado.
+- [x] Los 24 badges de `README.md` usan `8250DF` como color de fondo.
+- [x] Ningún badge contiene otro color hexadecimal (ni `%23XXXXXX`, ni `badgeColor`, ni nombres como `black` o `grey`).
+- [x] Todo badge con `logo=` incluye `logoColor=white`.
+- [x] Todos los badges conservan `style=flat-square`.
+- [x] Los textos visibles, el orden y los `alt` no cambian respecto a SPEC 01.
+- [x] Siguen existiendo 24 badges, repartidos 3 / 8 / 5 / 5 / 3 por categoría.
+- [x] La vista previa de GitHub renderiza sin imágenes rotas y los logos se distinguen sobre el morado.
 
 ## Decisiones tomadas y descartadas
 
