@@ -8,12 +8,11 @@ Backend Developer · Java & Spring Boot
 
 ## 🚀 About Me
 
-I am a **Software Developer** currently focused on **Backend Development** using **Java and Spring Boot**, also have intermediate knowledge of **TypeScript** and **Python**.
+Software developer focused on **backend development** with **Java and Spring Boot**, with working knowledge of **TypeScript** and **Python**. I care about how things work under the hood.
 
-I deeply care about **how things work under the hood**. I am passionate about:
-*   **Clean Code & Clean Architecture**
-*   **Design Patterns & Microservices**
-*   **Testing & QA**
+- 🧱 **Clean Code & Architecture**
+- 🧩 **Design Patterns & Microservices**
+- 🧪 **Testing & QA**
 
 ## 🛠️ Tech Stack
 
